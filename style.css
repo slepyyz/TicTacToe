@@ -1,0 +1,11 @@
+.cella{
+    width: 100px;
+    height: 100px;
+    border: 1px solid black;
+    font-size: 105px;
+}
+
+.jatek{
+    display: flex;
+    flex-wrap: wrap;
+}
